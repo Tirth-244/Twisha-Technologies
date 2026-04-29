@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Button } from '../components/Button';
 import { Card } from '../components/Card';
+import { HeroRightVisual } from '../components/HeroRightVisual';
 import { 
   MonitorSmartphone, Cloud, Server, Settings, 
   MapPin, BrainCircuit, ArrowRight, ShieldCheck, 
@@ -50,21 +51,9 @@ export function Home() {
               </div>
             </motion.div>
             
-            <motion.div 
-              initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative hidden lg:block"
-            >
-              <div className="absolute inset-0 bg-gradient-to-tr from-secondary/30 to-accent/30 rounded-3xl blur-3xl" />
-              <div className="relative glass-card aspect-square rounded-3xl border-white/20 p-8 flex items-center justify-center overflow-hidden">
-                 <div className="grid grid-cols-2 gap-6 w-full h-full">
-                    {[1,2,3,4].map(i => (
-                      <motion.div key={i} className="bg-white/5 rounded-2xl border border-white/10"
-                        animate={{ y: [0, -10, 0] }} transition={{ duration: 4, repeat: Infinity, delay: i * 0.5 }}
-                      />
-                    ))}
-                 </div>
-              </div>
-            </motion.div>
+            <div className="relative hidden lg:block">
+              <HeroRightVisual />
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
-import { Hexagon, Mail, MapPin, Phone, Globe, Users, Code2 } from 'lucide-react';
+import { Mail, MapPin, Phone, Globe, Users, Code2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { Logo } from './Logo';
 
 export function Footer() {
   return (
@@ -7,9 +8,12 @@ export function Footer() {
       <div className="container mx-auto px-6 max-w-7xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="space-y-6">
-            <Link to="/" className="flex items-center gap-2">
-              <Hexagon className="w-8 h-8 text-accent" />
-              <span className="text-xl font-bold tracking-tight text-white">Twisha Technologies</span>
+            <Link to="/" className="flex items-center gap-2 group">
+              <Logo className="w-10 h-10 text-accent group-hover:text-white transition-colors" />
+              <div className="flex flex-col">
+                <span className="text-xl font-bold tracking-tight text-white leading-none">Twisha Technologies</span>
+                <span className="text-[10px] text-gray-400 font-medium tracking-wide uppercase leading-tight mt-1">Empowering Next-Gen Voice Networks</span>
+              </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
               Transforming businesses with scalable digital solutions. We build the infrastructure of tomorrow, today.

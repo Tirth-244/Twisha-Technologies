@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Hexagon } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Button } from './Button';
+import { Logo } from './Logo';
 import { cn } from '../lib/utils';
 import { motion, AnimatePresence } from 'motion/react';
 
@@ -36,8 +37,11 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group">
-          <Hexagon className="w-8 h-8 text-accent group-hover:text-white transition-colors" />
-          <span className="text-xl font-bold tracking-tight text-white">Twisha Technologies</span>
+          <Logo className="w-9 h-9 text-accent group-hover:text-white transition-colors" />
+          <div className="flex flex-col">
+            <span className="text-xl font-bold tracking-tight text-white leading-none">Twisha Technologies</span>
+            <span className="text-[10px] text-gray-400 font-medium tracking-wide uppercase leading-tight mt-1">Empowering Next-Gen Voice Networks</span>
+          </div>
         </Link>
         
         {/* Desktop Nav */}
